@@ -1,0 +1,820 @@
+{
+  "SPECIES_DARKRAI": [
+    {
+      "Location": "Dark Cave",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "Route 45 side",
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0108_D42R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_DEOXYS": [
+    {
+      "Location": "Route 3",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "Interact with a meteorite to reveal it",
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0175_R03.s"
+      ]
+    }
+  ],
+  "SPECIES_MARSHADOW": [
+    {
+      "Location": "Burned Tower B1F",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0024_D18R0102.s"
+      ]
+    }
+  ],
+  "SPECIES_VICTINI": [
+    {
+      "Location": "Bell Tower Rooftop",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "At the roof where Ho-oh is found (after Ho-oh is caught)",
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0021_D17R0110.s"
+      ]
+    }
+  ],
+  "SPECIES_GENESECT": [
+    {
+      "Location": "Rocket HQ B2F",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "Near the generator",
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0090_D35R0103.s"
+      ]
+    }
+  ],
+  "SPECIES_HOOPA": [
+    {
+      "Location": "Ruins of Alph",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "Aerodactyl puzzle room",
+      "Requirements": "Earth Badge. Complete the Aerodactyl puzzle, then re-enter.",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0041_D24R0204.s"
+      ]
+    }
+  ],
+  "SPECIES_VOLCANION": [
+    {
+      "Location": "Cliff Edge Gate",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "Learn to swim",
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0121_D48R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_ZERAORA": [
+    {
+      "Location": "Route 10",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "Near the Power Plant",
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0191_R10.s"
+      ]
+    }
+  ],
+  "SPECIES_ZARUDE": [
+    {
+      "Location": "Route 48",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "Near the Safari Zone",
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0261_R48.s"
+      ]
+    }
+  ],
+  "SPECIES_PECHARUNT": [
+    {
+      "Location": "Lavender Town",
+      "Method": "Overworld fight",
+      "Level": 80,
+      "Details": "Near the House of Memories outside",
+      "Requirements": "All 16 Badges",
+      "Notes": "You can continue to attempt this by reloading the area until caught.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0767_T05.s"
+      ]
+    }
+  ],
+  "SPECIES_CELEBI": [
+    {
+      "Location": "Ilex Forest",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Details": "Check the Shrine",
+      "Requirements": "Earth Badge, then defeat Pryce at the shrine.",
+      "Notes": "Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0092_D36R0101.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_JIRACHI": [
+    {
+      "Location": "Ilex Forest",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Requirements": "Get Celebi",
+      "Notes": "Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0092_D36R0101.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_MEW": [
+    {
+      "Location": "Mt. Silver Summit",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Requirements": "Defeat Red at Mt. Silver",
+      "Notes": "Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0107_D41R0108.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_MANAPHY": [
+    {
+      "Location": "Whirl Islands B3F",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Requirements": "All 16 Badges",
+      "Notes": "Rare Candy overlook area. Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0965_D40R0106.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_SHAYMIN": [
+    {
+      "Location": "Viridian Forest",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Requirements": "All 16 Badges",
+      "Notes": "Look for Flowers on the west side. Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0115_D46R0101.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_DIANCIE": [
+    {
+      "Location": "Cerulean Cave 1F",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Requirements": "All 16 Badges",
+      "Notes": "Near the entrance. Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0967_D03R0101.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_MAGEARNA": [
+    {
+      "Location": "Olivine Lighthouse",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Details": "Exterior",
+      "Requirements": "All 16 Badges",
+      "Notes": "On the balcony. Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0063_D27R0103.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_MELTAN": [
+    {
+      "Location": "Goldenrod Magnet Train Station 1F",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Requirements": "All 16 Badges",
+      "Notes": "On the right side of the station. Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0893_T25R0501.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_ARCEUS": [
+    {
+      "Location": "Ruins of Alph",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Details": "Hall entrance",
+      "Requirements": "Enter the Hall of Fame with all 16 badges, then receive Elm’s call in New Bark Town.",
+      "Notes": "Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0048_D24R0211.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_MELOETTA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Overworld Mystery Gift",
+      "Level": 50,
+      "Details": "Exterior",
+      "Requirements": "Defeat Cynthia during the Sinjoh event. Bring fateful Arceus with to progress the event",
+      "Notes": "Claim at a Poké Mart",
+      "Sources": [
+        "data/scr_seq/scr_seq_0130_D51R0101.s",
+        "src/field/mystery_gift.c"
+      ]
+    }
+  ],
+  "SPECIES_DIALGA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "Get fateful Arceus and bring it to Ruins of Alph after defeating the Elite 4. First visit",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s"
+      ]
+    }
+  ],
+  "SPECIES_PALKIA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "Get fateful Arceus and bring it to Ruins of Alph after defeating the Elite 4. First visit",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s"
+      ]
+    }
+  ],
+  "SPECIES_GIRATINA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "Get fateful Arceus and bring it to Ruins of Alph after defeating the Elite 4. First visit",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s"
+      ]
+    }
+  ],
+  "SPECIES_RESHIRAM": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. First repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_ZEKROM": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. First repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_KYUREM": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. First repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_XERNEAS": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Second repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_YVELTAL": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Second repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_NECROZMA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Second repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_SOLGALEO": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Third repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_LUNALA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Third repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_COSMOG": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Third repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_ZACIAN": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Fourth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_ZAMAZENTA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Fourth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_ETERNATUS": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Fourth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_KORAIDON": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Fifth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_MIRAIDON": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Fifth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_CALYREX": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Fifth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_SPECTRIER": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Fifth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_GLASTRIER": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Fifth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_TERAPAGOS": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Sixth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_OGERPON": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Sixth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_ZYGARDE": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Sixth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_GROUDON": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Seventh repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    },
+    {
+      "Location": "Embedded Tower",
+      "Method": "Overworld fight",
+      "Level": 50,
+      "Requirements": "Red Orb (SoulSilver encounter).",
+      "Sources": [
+        "data/scr_seq/scr_seq_0133_D52R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_KYOGRE": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Seventh repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    },
+    {
+      "Location": "Embedded Tower",
+      "Method": "Overworld fight",
+      "Level": 50,
+      "Requirements": "Blue Orb.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0134_D52R0102.s"
+      ]
+    }
+  ],
+  "SPECIES_RAYQUAZA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Seventh repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    },
+    {
+      "Location": "Embedded Tower",
+      "Method": "Overworld fight",
+      "Level": 50,
+      "Requirements": "Jade Orb, obtained by showing Oak the Embedded Tower Kyogre and Groudon.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0135_D52R0103.s"
+      ]
+    }
+  ],
+  "SPECIES_ARTICUNO_GALARIAN": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Eighth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_ZAPDOS_GALARIAN": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Eighth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_MOLTRES_GALARIAN": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Eighth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    }
+  ],
+  "SPECIES_LUGIA": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Ninth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    },
+    {
+      "Location": "Whirl Islands",
+      "Method": "Overworld fight",
+      "Level": 70,
+      "Details": "Normal HeartGold encounter",
+      "Requirements": "Silver Wing.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0104_D40R0107.s"
+      ]
+    }
+  ],
+  "SPECIES_HO_OH": [
+    {
+      "Location": "Sinjoh Ruins",
+      "Method": "Creation gift",
+      "Level": 1,
+      "Details": "Mystri Stage",
+      "Requirements": "After Sinjoh event, defeat the Elite 4 again then interact with the Unown in your house. Ninth repeat",
+      "Sources": [
+        "data/scr_seq/scr_seq_0131_D51R0201.s",
+        "data/scr_seq/scr_seq_0825_T10R0701.s"
+      ]
+    },
+    {
+      "Location": "Bell Tower Rooftop",
+      "Method": "Overworld fight",
+      "Level": 60,
+      "Requirements": "Rainbow Wing and Clear Bell; complete the Kimono Girls ceremony.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0021_D17R0110.s"
+      ]
+    }
+  ],
+  "SPECIES_SUICUNE": [
+    {
+      "Location": "Route 25",
+      "Method": "Overworld fight",
+      "Level": 40,
+      "Details": "Normal HeartGold encounter",
+      "Requirements": "Follow Suicune’s encounters with Eusine to Route 25.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0216_R25.s"
+      ]
+    }
+  ],
+  "SPECIES_ARTICUNO": [
+    {
+      "Location": "Seafoam Islands B4F",
+      "Method": "Overworld fight",
+      "Details": "Normal HeartGold encounter",
+      "Level": 50,
+      "Sources": [
+        "data/scr_seq/scr_seq_0014_D11R0105.s"
+      ]
+    }
+  ],
+  "SPECIES_ZAPDOS": [
+    {
+      "Location": "Route 10",
+      "Method": "Overworld fight",
+      "Details": "Normal HeartGold encounter",
+      "Level": 50,
+      "Requirements": "All 16 Badges",
+      "Sources": [
+        "data/scr_seq/scr_seq_0191_R10.s"
+      ]
+    }
+  ],
+  "SPECIES_MOLTRES": [
+    {
+      "Location": "Mt. Silver Cave",
+      "Method": "Overworld fight",
+      "Details": "Normal HeartGold encounter",
+      "Level": 50,
+      "Sources": [
+        "data/scr_seq/scr_seq_0106_D41R0105.s"
+      ]
+    }
+  ],
+  "SPECIES_MEWTWO": [
+    {
+      "Location": "Cerulean Cave B1F",
+      "Method": "Overworld fight",
+      "Details": "Normal HeartGold encounter",
+      "Level": 70,
+      "Sources": [
+        "data/scr_seq/scr_seq_0011_D03R0103.s"
+      ]
+    }
+  ],
+  "SPECIES_LATIOS": [
+    {
+      "Location": "Kanto",
+      "Method": "Roaming",
+      "Details": "Normal HeartGold encounter",
+      "Level": 35,
+      "Requirements": "Meet Steven in Vermilion City during the Copycat’s Lost Item event.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0776_T06.s",
+        "src/field/field_roamer.c"
+      ]
+    }
+  ],
+  "SPECIES_RAIKOU": [
+    {
+      "Location": "Johto",
+      "Method": "Roaming",
+      "Level": 40,
+      "Details": "Normal HeartGold encounter",
+      "Requirements": "Released from Burned Tower B1F.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0024_D18R0102.s",
+        "src/field/field_roamer.c"
+      ]
+    }
+  ],
+  "SPECIES_ENTEI": [
+    {
+      "Location": "Johto",
+      "Method": "Roaming",
+      "Level": 40,
+      "Details": "Normal HeartGold encounter",
+      "Requirements": "Released from Burned Tower B1F.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0024_D18R0102.s",
+        "src/field/field_roamer.c"
+      ]
+    }
+  ],
+  "SPECIES_LATIAS": [
+    {
+      "Location": "Kanto",
+      "Method": "Roaming",
+      "Level": 35,
+      "Details": "Normal HeartGold encounter",
+      "Requirements": "Meet Steven in Vermilion City during the Copycat’s Lost Item event.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0776_T06.s",
+        "src/field/field_roamer.c"
+      ]
+    }
+  ]
+}
