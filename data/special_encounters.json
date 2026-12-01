@@ -702,7 +702,7 @@
       "Location": "Bell Tower Rooftop",
       "Method": "Overworld fight",
       "Level": 60,
-      "Requirements": "Rainbow Wing and Clear Bell; complete the Kimono Girls ceremony.",
+      "Requirements": "Rainbow Wing and Clear Bell then complete the Kimono Girls ceremony.",
       "Sources": [
         "data/scr_seq/scr_seq_0021_D17R0110.s"
       ]
@@ -814,6 +814,479 @@
       "Sources": [
         "data/scr_seq/scr_seq_0776_T06.s",
         "src/field/field_roamer.c"
+      ]
+    }
+  ],
+  "SPECIES_BULBASAUR": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "Pallet Town",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Professor Oak’s lab",
+      "Requirements": "Visit Professor Oak after Red",
+      "Notes": "Choose one of Bulbasaur, Charmander, or Squirtle.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0740_T01R0301.s",
+        "data/scr_seq/scr_seq_0107_D41R0108.s"
+      ]
+    }
+  ],
+  "SPECIES_CHARMANDER": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "Pallet Town",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Professor Oak’s lab",
+      "Requirements": "Defeat Red, then visit Professor Oak.",
+      "Notes": "Choose one of Bulbasaur, Charmander, or Squirtle.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0740_T01R0301.s",
+        "data/scr_seq/scr_seq_0107_D41R0108.s"
+      ]
+    }
+  ],
+  "SPECIES_SQUIRTLE": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "Pallet Town",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Professor Oak’s lab",
+      "Requirements": "Defeat Red, then visit Professor Oak.",
+      "Notes": "Choose one of Bulbasaur, Charmander, or Squirtle.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0740_T01R0301.s",
+        "data/scr_seq/scr_seq_0107_D41R0108.s"
+      ]
+    }
+  ],
+  "SPECIES_CHIKORITA": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "New Bark Town",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "Choose your first Pokémon at the start of the game.",
+      "Notes": "Choose one of Chikorita, Cyndaquil, or Totodile.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s",
+        "src/individual/Starter.c"
+      ]
+    }
+  ],
+  "SPECIES_CYNDAQUIL": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "New Bark Town",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "Choose your first Pokémon at the start of the game.",
+      "Notes": "Choose one of Chikorita, Cyndaquil, or Totodile.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s",
+        "src/individual/Starter.c"
+      ]
+    }
+  ],
+  "SPECIES_TOTODILE": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "New Bark Town",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "Choose your first Pokémon at the start of the game.",
+      "Notes": "Choose one of Chikorita, Cyndaquil, or Totodile.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s",
+        "src/individual/Starter.c"
+      ]
+    }
+  ],
+  "SPECIES_TREECKO": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "Saffron City",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Silph Co.",
+      "Requirements": "Defeat Red and meet Steven during the Vermilion City event.",
+      "Notes": "Choose one of Treecko, Torchic, or Mudkip.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0837_T11R0701.s",
+        "data/scr_seq/scr_seq_0776_T06.s"
+      ]
+    }
+  ],
+  "SPECIES_TORCHIC": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "Saffron City",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Silph Co. 1F",
+      "Requirements": "Defeat Red and meet Steven during the Vermilion City event.",
+      "Notes": "Choose one of Treecko, Torchic, or Mudkip.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0837_T11R0701.s",
+        "data/scr_seq/scr_seq_0776_T06.s"
+      ]
+    }
+  ],
+  "SPECIES_MUDKIP": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    },
+    {
+      "Location": "Saffron City",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Silph Co.",
+      "Requirements": "Meet Steven after Red during the Vermilion City event",
+      "Notes": "Choose one of Treecko, Torchic, or Mudkip.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0837_T11R0701.s",
+        "data/scr_seq/scr_seq_0776_T06.s"
+      ]
+    }
+  ],
+  "SPECIES_TURTWIG": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_CHIMCHAR": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_PIPLUP": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_SNIVY": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_TEPIG": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_OSHAWOTT": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_CHESPIN": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_FENNEKIN": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_FROAKIE": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_ROWLET": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_LITTEN": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_POPPLIO": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_GROOKEY": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_SCORBUNNY": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_SOBBLE": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_SPRIGATITO": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_FUECOCO": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_QUAXLY": [
+    {
+      "Location": "New Bark Town",
+      "Method": "Starter Ticket",
+      "Level": 10,
+      "Details": "Professor Elm’s lab",
+      "Requirements": "One Starter Ticket",
+      "Notes": "Choose any starter",
+      "Sources": [
+        "data/scr_seq/scr_seq_0843_T20R0101.s"
+      ]
+    }
+  ],
+  "SPECIES_EEVEE": [
+    {
+      "Location": "Goldenrod City",
+      "Method": "Gift",
+      "Level": 5,
+      "Details": "Bill’s house",
+      "Requirements": "Meet Bill at the Ecruteak City Pokémon Center, then visit his house in Goldenrod City.",
+      "Notes": "Receive Eevee from Bill once per game.",
+      "Sources": [
+        "data/scr_seq/scr_seq_0892_T25R0401.s",
+        "data/scr_seq/scr_seq_0923_T27PC0101.s"
       ]
     }
   ]
