@@ -8717,7 +8717,7 @@
     "Name": "Cynthia",
     "Data": {
       "trainerType": "TRAINER_DATA_TYPE_MOVES | TRAINER_DATA_TYPE_ITEMS | TRAINER_DATA_TYPE_ABILITY | TRAINER_DATA_TYPE_IV_EV_SET | TRAINER_DATA_TYPE_NATURE_SET | TRAINER_DATA_TYPE_SHINY_LOCK | TRAINER_DATA_TYPE_ADDITIONAL_FLAGS",
-      "trainerClass": "TRAINERCLASS_PKMN_TRAINER_CYNTHIA",
+      "trainerClass": "TRAINERCLASS_CHAMPION_CYNTHIA",
       "items": [
         "ITEM_NONE",
         "ITEM_NONE",
@@ -23858,7 +23858,7 @@
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 76,
-        "species": "SPECIES_DARMANITAN_GALARIAN",
+        "species": "SPECIES_DARMANITAN_ZEN_MODE",
         "item": "ITEM_CHOICE_SCARF",
         "moves": [
           "MOVE_SUPERPOWER",
@@ -66775,7 +66775,7 @@
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 80,
-        "species": "SPECIES_DARMANITAN_GALARIAN",
+        "species": "SPECIES_DARMANITAN_ZEN_MODE",
         "item": "ITEM_CHOICE_SCARF",
         "moves": [
           "MOVE_SUPERPOWER",
