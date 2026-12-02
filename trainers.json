@@ -20992,10 +20992,10 @@
         "species": "SPECIES_TORKOAL",
         "item": "ITEM_HEAT_ROCK",
         "moves": [
-          "MOVE_STEALTH_ROCK",
-          "MOVE_SCALD",
+          "MOVE_WIDE_GUARD",
+          "MOVE_FIRE_SPIN",
           "MOVE_LAVA_PLUME",
-          "MOVE_SUNNY_DAY"
+          "MOVE_HELPING_HAND"
         ],
         "ability": "ABILITY_DROUGHT",
         "setIvs": [
@@ -21062,9 +21062,9 @@
         "species": "SPECIES_EXEGGUTOR_ALOLAN",
         "item": "ITEM_SITRUS_BERRY",
         "moves": [
-          "MOVE_PROTECT",
+          "MOVE_GIGA_DRAIN",
           "MOVE_DRACO_METEOR",
-          "MOVE_LEAF_STORM",
+          "MOVE_BARRAGE",
           "MOVE_SLUDGE_BOMB"
         ],
         "ability": "ABILITY_HARVEST",
@@ -21515,7 +21515,7 @@
         "item": "ITEM_CHARIZARDITE_Y",
         "moves": [
           "MOVE_PLAY_ROUGH",
-          "MOVE_SUCKER_PUNCH",
+          "MOVE_KNOCK_OFF",
           "MOVE_SWORDS_DANCE",
           "MOVE_SHADOW_CLAW"
         ],
@@ -21582,12 +21582,12 @@
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 58,
         "species": "SPECIES_KINGAMBIT",
-        "item": "ITEM_BLACK_GLASSES",
+        "item": "ITEM_ASSAULT_VEST",
         "moves": [
           "MOVE_SUCKER_PUNCH",
           "MOVE_IRON_HEAD",
-          "MOVE_PROTECT",
-          "MOVE_SWORDS_DANCE"
+          "MOVE_GUILLOTINE",
+          "MOVE_KOWTOW_CLEAVE"
         ],
         "ability": "ABILITY_SUPREME_OVERLORD",
         "setIvs": [
@@ -21619,9 +21619,9 @@
         "species": "SPECIES_HONCHKROW",
         "item": "ITEM_LIFE_ORB",
         "moves": [
-          "MOVE_SUCKER_PUNCH",
+          "MOVE_KNOCK_OFF",
           "MOVE_BRAVE_BIRD",
-          "MOVE_SUPERPOWER",
+          "MOVE_TAILWIND",
           "MOVE_PROTECT"
         ],
         "ability": "ABILITY_MOXIE",
@@ -30055,9 +30055,9 @@
         "level": 64,
         "species": "SPECIES_HEATMOR",
         "moves": [
-          "MOVE_POWER_GEM",
-          "MOVE_EARTH_POWER",
-          "MOVE_LAVA_PLUME",
+          "MOVE_FIRE_LASH",
+          "MOVE_HIGH_HORSEPOWER",
+          "MOVE_ROCK_SLIDE",
           "MOVE_PROTECT"
         ],
         "ballSeal": 0,
@@ -60837,9 +60837,9 @@
         "level": 76,
         "species": "SPECIES_HEATMOR",
         "moves": [
-          "MOVE_POWER_GEM",
-          "MOVE_EARTH_POWER",
-          "MOVE_LAVA_PLUME",
+          "MOVE_FIRE_LASH",
+          "MOVE_HIGH_HORSEPOWER",
+          "MOVE_ROCK_SLIDE",
           "MOVE_PROTECT"
         ],
         "ballSeal": 0,
