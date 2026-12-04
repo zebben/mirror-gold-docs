@@ -1289,5 +1289,649 @@
         "data/scr_seq/scr_seq_0923_T27PC0101.s"
       ]
     }
+  ],
+  "SPECIES_KUBFU": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8 Badges",
+      "Notes": "Encounter 1 of 46 in a fixed sequence of legends, repeating until caught. of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_POIPOLE": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Kubfu (the previous in the special encounter chain)",
+      "Notes": "Encounter 2 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_TYPE_NULL": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Poipole (the previous in the special encounter chain)",
+      "Notes": "Encounter 3 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_REGICE": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Type Null (the previous in the special encounter chain)",
+      "Notes": "Encounter 4 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_GUZZLORD": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Regice (the previous in the special encounter chain)",
+      "Notes": "Encounter 5 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_REGIROCK": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Guzzlord (the previous in the special encounter chain)",
+      "Notes": "Encounter 6 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_MESPRIT": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Regirock (the previous in the special encounter chain)",
+      "Notes": "Encounter 7 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_WO_CHIEN": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Mesprit (the previous in the special encounter chain)",
+      "Notes": "Encounter 8 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_REGIGIGAS": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Wo Chien (the previous in the special encounter chain)",
+      "Notes": "Encounter 9 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_SILVALLY": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Regigigas (the previous in the special encounter chain)",
+      "Notes": "Encounter 10 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_VIRIZION": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Silvally (the previous in the special encounter chain)",
+      "Notes": "Encounter 11 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_OKIDOGI": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Virizion (the previous in the special encounter chain)",
+      "Notes": "Encounter 12 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_FEZANDIPITI": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Okidogi (the previous in the special encounter chain)",
+      "Notes": "Encounter 13 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_COBALION": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Fezandipiti (the previous in the special encounter chain)",
+      "Notes": "Encounter 14 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_UXIE": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Cobalion (the previous in the special encounter chain)",
+      "Notes": "Encounter 15 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_MUNKIDORI": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Uxie (the previous in the special encounter chain)",
+      "Notes": "Encounter 16 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_XURKITREE": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Munkidori (the previous in the special encounter chain)",
+      "Notes": "Encounter 17 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_REGISTEEL": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Xurkitree (the previous in the special encounter chain)",
+      "Notes": "Encounter 18 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_TAPU_BULU": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Registeel (the previous in the special encounter chain)",
+      "Notes": "Encounter 19 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_REGIDRAGO": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Tapu Bulu (the previous in the special encounter chain)",
+      "Notes": "Encounter 20 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_BUZZWOLE": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Regidrago (the previous in the special encounter chain)",
+      "Notes": "Encounter 21 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_CELESTEELA": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Buzzwole (the previous in the special encounter chain)",
+      "Notes": "Encounter 22 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_STAKATAKA": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Celesteela (the previous in the special encounter chain)",
+      "Notes": "Encounter 23 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_KELDEO": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Stakataka (the previous in the special encounter chain)",
+      "Notes": "Encounter 24 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_AZELF": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Keldeo (the previous in the special encounter chain)",
+      "Notes": "Encounter 25 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_TERRAKION": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Azelf (the previous in the special encounter chain)",
+      "Notes": "Encounter 26 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_NIHILEGO": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Terrakion (the previous in the special encounter chain)",
+      "Notes": "Encounter 27 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_TAPU_FINI": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Nihilego (the previous in the special encounter chain)",
+      "Notes": "Encounter 28 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_BLACEPHALON": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Tapu Fini (the previous in the special encounter chain)",
+      "Notes": "Encounter 29 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_KARTANA": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Blacephalon (the previous in the special encounter chain)",
+      "Notes": "Encounter 30 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_CRESSELIA": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Kartana (the previous in the special encounter chain)",
+      "Notes": "Encounter 31 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_TAPU_KOKO": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Cresselia (the previous in the special encounter chain)",
+      "Notes": "Encounter 32 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_ENAMORUS": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Tapu Koko (the previous in the special encounter chain)",
+      "Notes": "Encounter 33 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_HEATRAN": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Enamorus (the previous in the special encounter chain)",
+      "Notes": "Encounter 34 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_TORNADUS": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Heatran (the previous in the special encounter chain)",
+      "Notes": "Encounter 35 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_THUNDURUS": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Tornadus (the previous in the special encounter chain)",
+      "Notes": "Encounter 36 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_TING_LU": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Thundurus (the previous in the special encounter chain)",
+      "Notes": "Encounter 37 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_REGIELEKI": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Ting Lu (the previous in the special encounter chain)",
+      "Notes": "Encounter 38 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_TAPU_LELE": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Regieleki (the previous in the special encounter chain)",
+      "Notes": "Encounter 39 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_PHEROMOSA": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Tapu Lele (the previous in the special encounter chain)",
+      "Notes": "Encounter 40 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_CHIEN_PAO": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Pheromosa (the previous in the special encounter chain)",
+      "Notes": "Encounter 41 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_CHI_YU": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Chien Pao (the previous in the special encounter chain)",
+      "Notes": "Encounter 42 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_RAGING_BOLT": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Chi Yu (the previous in the special encounter chain)",
+      "Notes": "Encounter 43 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_GOUGING_FIRE": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching After catching Raging Bolt (the previous in the special encounter chain)",
+      "Notes": "Encounter 44 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_LANDORUS": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Gouging Fire (the previous in the special encounter chain)",
+      "Notes": "Encounter 45 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
+  ],
+  "SPECIES_WALKING_WAKE": [
+    {
+      "Location": "Anywhere (land encounters)",
+      "Method": "Special wild encounter",
+      "Level": null,
+      "Requirements": "8+ Badges. After catching Landorus (the previous in the special encounter chain)",
+      "Notes": "Encounter 46 of 46 in a fixed sequence of legends, repeating until caught. Levels follow normal wild encounter scaling. 1% chance per land encounter then 5% after all 16 badges. After the final species is caught, these slots return to randomized wild encounters.",
+      "Sources": [
+        "src/field/randomizer.c",
+        "src/field/enemy_party.c",
+        "asm/field/field_hooks.s"
+      ]
+    }
   ]
 }
