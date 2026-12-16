@@ -1994,23 +1994,23 @@
       {
         "ivs": 200,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_2",
-        "level": 16,
-        "species": "SPECIES_SCYTHER",
+        "level": 14,
+        "species": "SPECIES_LARVESTA",
         "item": "ITEM_NONE",
         "moves": [
-          "MOVE_U_TURN",
-          "MOVE_QUICK_ATTACK",
-          "MOVE_PURSUIT",
-          "MOVE_BUG_BITE"
+          "MOVE_EMBER",
+          "MOVE_MEGA_DRAIN",
+          "MOVE_STRUGGLE_BUG",
+          "MOVE_STRING_SHOT"
         ],
-        "ability": "ABILITY_TECHNICIAN",
+        "ability": "ABILITY_FLAME_BODY",
         "setIvs": [
-          25,
-          25,
-          25,
-          25,
-          25,
-          25
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
         ],
         "setEvs": [
           84,
@@ -2020,7 +2020,7 @@
           84,
           84
         ],
-        "nature": "NATURE_JOLLY",
+        "nature": "NATURE_BOLD",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
@@ -2064,23 +2064,23 @@
       {
         "ivs": 200,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_2",
-        "level": 14,
-        "species": "SPECIES_LARVESTA",
+        "level": 16,
+        "species": "SPECIES_SCYTHER",
         "item": "ITEM_NONE",
         "moves": [
-          "MOVE_EMBER",
-          "MOVE_MEGA_DRAIN",
-          "MOVE_STRUGGLE_BUG",
-          "MOVE_STRING_SHOT"
+          "MOVE_U_TURN",
+          "MOVE_QUICK_ATTACK",
+          "MOVE_PURSUIT",
+          "MOVE_BUG_BITE"
         ],
-        "ability": "ABILITY_FLAME_BODY",
+        "ability": "ABILITY_TECHNICIAN",
         "setIvs": [
-          31,
-          31,
-          31,
-          31,
-          31,
-          31
+          25,
+          25,
+          25,
+          25,
+          25,
+          25
         ],
         "setEvs": [
           84,
@@ -2090,7 +2090,7 @@
           84,
           84
         ],
-        "nature": "NATURE_BOLD",
+        "nature": "NATURE_JOLLY",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
@@ -2977,20 +2977,20 @@
         ],
         "ability": "ABILITY_TECHNICIAN",
         "setIvs": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
         ],
         "setEvs": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
+          84,
+          84,
+          84,
+          84,
+          84,
+          84
         ],
         "nature": "NATURE_SERIOUS",
         "shinyLock": 0,
@@ -3104,15 +3104,15 @@
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 26,
-        "species": "SPECIES_TYPHLOSION_HISUIAN",
-        "item": "ITEM_LAGGING_TAIL",
+        "species": "SPECIES_GOLETT",
+        "item": "ITEM_PUNCHING_GLOVE",
         "moves": [
-          "MOVE_ERUPTION",
-          "MOVE_LAVA_PLUME",
-          "MOVE_FLING",
-          "MOVE_SHADOW_BALL"
+          "MOVE_SHADOW_PUNCH",
+          "MOVE_HIGH_HORSEPOWER",
+          "MOVE_IRON_DEFENSE",
+          "MOVE_HEAVY_SLAM"
         ],
-        "ability": "ABILITY_MOLD_BREAKER",
+        "ability": "ABILITY_IRON_FIST",
         "setIvs": [
           31,
           31,
@@ -3129,11 +3129,10 @@
           84,
           84
         ],
-        "nature": "NATURE_MODEST",
+        "nature": "NATURE_ADAMANT",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "speciesExpression": "MON_WITH_FORM(SPECIES_TYPHLOSION, 1)",
         "partySlot": 1
       },
       {
@@ -3153,7 +3152,7 @@
           31,
           31,
           31,
-          0,
+          31,
           31,
           31
         ],
@@ -3175,20 +3174,20 @@
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 26,
-        "species": "SPECIES_GOLETT",
-        "item": "ITEM_PUNCHING_GLOVE",
+        "species": "SPECIES_TYPHLOSION_HISUIAN",
+        "item": "ITEM_QUICK_CLAW",
         "moves": [
-          "MOVE_SHADOW_PUNCH",
-          "MOVE_HIGH_HORSEPOWER",
-          "MOVE_IRON_DEFENSE",
-          "MOVE_HEAVY_SLAM"
+          "MOVE_ERUPTION",
+          "MOVE_FLAMETHROWER",
+          "MOVE_PROTECT",
+          "MOVE_SHADOW_BALL"
         ],
-        "ability": "ABILITY_IRON_FIST",
+        "ability": "ABILITY_MOLD_BREAKER",
         "setIvs": [
           31,
           31,
           31,
-          0,
+          31,
           31,
           31
         ],
@@ -3200,10 +3199,11 @@
           84,
           84
         ],
-        "nature": "NATURE_ADAMANT",
+        "nature": "NATURE_TIMID",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
+        "speciesExpression": "MON_WITH_FORM(SPECIES_TYPHLOSION, 1)",
         "partySlot": 3
       },
       {
@@ -3211,11 +3211,11 @@
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 28,
         "species": "SPECIES_MISMAGIUS",
-        "item": "ITEM_NONE",
+        "item": "ITEM_BERRY_JUICE",
         "moves": [
           "MOVE_SHADOW_BALL",
           "MOVE_DAZZLING_GLEAM",
-          "MOVE_MAGICAL_LEAF",
+          "MOVE_TAUNT",
           "MOVE_MYSTICAL_FIRE"
         ],
         "ability": "ABILITY_LEVITATE",
@@ -3280,10 +3280,10 @@
         "species": "SPECIES_VANILLUXE",
         "item": "ITEM_ICY_ROCK",
         "moves": [
-          "MOVE_PROTECT",
+          "MOVE_DAZZLING_GLEAM",
           "MOVE_HAIL",
           "MOVE_WEATHER_BALL",
-          "MOVE_LIGHT_SCREEN"
+          "MOVE_AURORA_VEIL"
         ],
         "ability": "ABILITY_SNOW_WARNING",
         "setIvs": [
@@ -3313,7 +3313,7 @@
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 40,
         "species": "SPECIES_ARCTOVISH",
-        "item": "ITEM_NONE",
+        "item": "ITEM_ASSAULT_VEST",
         "moves": [
           "MOVE_LIQUIDATION",
           "MOVE_ICICLE_CRASH",
@@ -3385,10 +3385,10 @@
         "species": "SPECIES_MAMOSWINE",
         "item": "ITEM_LIFE_ORB",
         "moves": [
-          "MOVE_EARTHQUAKE",
+          "MOVE_HIGH_HORSEPOWER",
           "MOVE_ICICLE_CRASH",
           "MOVE_ICE_SHARD",
-          "MOVE_IRON_HEAD"
+          "MOVE_PROTECT"
         ],
         "ability": "ABILITY_THICK_FAT",
         "setIvs": [
@@ -3519,15 +3519,15 @@
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 41,
-        "species": "SPECIES_FORRETRESS",
-        "item": "ITEM_LEFTOVERS",
+        "species": "SPECIES_SKARMORY",
+        "item": "ITEM_SHARP_BEAK",
         "moves": [
-          "MOVE_SPIKES",
-          "MOVE_VOLT_SWITCH",
-          "MOVE_GYRO_BALL",
-          "MOVE_PROTECT"
+          "MOVE_TAILWIND",
+          "MOVE_ROOST",
+          "MOVE_WING_ATTACK",
+          "MOVE_U_TURN"
         ],
-        "ability": "ABILITY_OVERCOAT",
+        "ability": "ABILITY_STURDY",
         "setIvs": [
           31,
           31,
@@ -3544,7 +3544,7 @@
           84,
           84
         ],
-        "nature": "NATURE_RELAXED",
+        "nature": "NATURE_IMPISH",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
@@ -3557,7 +3557,7 @@
         "species": "SPECIES_EMPOLEON",
         "item": "ITEM_DAMP_ROCK",
         "moves": [
-          "MOVE_SCALD",
+          "MOVE_HYDRO_PUMP",
           "MOVE_RAIN_DANCE",
           "MOVE_FLASH_CANNON",
           "MOVE_TOXIC"
@@ -3589,13 +3589,48 @@
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 41,
-        "species": "SPECIES_SKARMORY",
-        "item": "ITEM_NONE",
+        "species": "SPECIES_FORRETRESS",
+        "item": "ITEM_LEFTOVERS",
         "moves": [
-          "MOVE_TAILWIND",
-          "MOVE_ROOST",
-          "MOVE_FLY",
-          "MOVE_U_TURN"
+          "MOVE_SPIKES",
+          "MOVE_VOLT_SWITCH",
+          "MOVE_GYRO_BALL",
+          "MOVE_HELPING_HAND"
+        ],
+        "ability": "ABILITY_OVERCOAT",
+        "setIvs": [
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "setEvs": [
+          84,
+          84,
+          84,
+          84,
+          84,
+          84
+        ],
+        "nature": "NATURE_RELAXED",
+        "shinyLock": 0,
+        "additionalFlags": 0,
+        "ballSeal": 0,
+        "partySlot": 2
+      },
+      {
+        "ivs": 255,
+        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
+        "level": 40,
+        "species": "SPECIES_MAGNEZONE",
+        "item": "ITEM_MAGNET",
+        "moves": [
+          "MOVE_VOLT_SWITCH",
+          "MOVE_THUNDERBOLT",
+          "MOVE_FLASH_CANNON",
+          "MOVE_HEAL_PULSE"
         ],
         "ability": "ABILITY_STURDY",
         "setIvs": [
@@ -3614,23 +3649,23 @@
           84,
           84
         ],
-        "nature": "NATURE_CALM",
+        "nature": "NATURE_MODEST",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "partySlot": 2
+        "partySlot": 3
       },
       {
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 40,
         "species": "SPECIES_METAGROSS",
-        "item": "ITEM_NONE",
+        "item": "ITEM_LIFE_ORB",
         "moves": [
           "MOVE_METEOR_MASH",
           "MOVE_ZEN_HEADBUTT",
-          "MOVE_EARTHQUAKE",
-          "MOVE_AGILITY"
+          "MOVE_HAMMER_ARM",
+          "MOVE_PURSUIT"
         ],
         "ability": "ABILITY_TOUGH_CLAWS",
         "setIvs": [
@@ -3653,7 +3688,7 @@
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "partySlot": 3
+        "partySlot": 4
       },
       {
         "ivs": 255,
@@ -3688,7 +3723,7 @@
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "partySlot": 4
+        "partySlot": 5
       }
     ],
     "Text": [
@@ -3764,12 +3799,12 @@
         "species": "SPECIES_SCRAFTY",
         "item": "ITEM_LEFTOVERS",
         "moves": [
-          "MOVE_TOXIC",
-          "MOVE_FOCUS_PUNCH",
-          "MOVE_SUBSTITUTE",
+          "MOVE_KNOCK_OFF",
+          "MOVE_FAKE_OUT",
+          "MOVE_DRAIN_PUNCH",
           "MOVE_DETECT"
         ],
-        "ability": "ABILITY_SHED_SKIN",
+        "ability": "ABILITY_MOXIE",
         "setIvs": [
           31,
           31,
@@ -3786,7 +3821,7 @@
           84,
           84
         ],
-        "nature": "NATURE_CAREFUL",
+        "nature": "NATURE_ADAMANT",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
@@ -3831,8 +3866,43 @@
         "ivs": 200,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 37,
+        "species": "SPECIES_KOMMO_O",
+        "item": "ITEM_BERRY_JUICE",
+        "moves": [
+          "MOVE_DRAGON_PULSE",
+          "MOVE_FOCUS_BLAST",
+          "MOVE_FLAMETHROWER",
+          "MOVE_PROTECT"
+        ],
+        "ability": "ABILITY_BULLETPROOF",
+        "setIvs": [
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "setEvs": [
+          84,
+          84,
+          84,
+          84,
+          84,
+          84
+        ],
+        "nature": "NATURE_TIMID",
+        "shinyLock": 0,
+        "additionalFlags": 0,
+        "ballSeal": 0,
+        "partySlot": 3
+      },
+      {
+        "ivs": 200,
+        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
+        "level": 37,
         "species": "SPECIES_ANNIHILAPE",
-        "item": "ITEM_NONE",
+        "item": "ITEM_FOCUS_SASH",
         "moves": [
           "MOVE_SHADOW_CLAW",
           "MOVE_ROCK_SMASH",
@@ -3860,7 +3930,7 @@
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "partySlot": 3
+        "partySlot": 4
       },
       {
         "ivs": 200,
@@ -3895,7 +3965,7 @@
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "partySlot": 4
+        "partySlot": 5
       }
     ],
     "Text": [
@@ -3932,6 +4002,76 @@
       {
         "ivs": 200,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
+        "level": 49,
+        "species": "SPECIES_GYARADOS",
+        "item": "ITEM_LEFTOVERS",
+        "moves": [
+          "MOVE_WAVE_CRASH",
+          "MOVE_DRAGON_RUSH",
+          "MOVE_HIGH_HORSEPOWER",
+          "MOVE_PROTECT"
+        ],
+        "ability": "ABILITY_INTIMIDATE",
+        "setIvs": [
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "setEvs": [
+          84,
+          84,
+          84,
+          84,
+          84,
+          84
+        ],
+        "nature": "NATURE_JOLLY",
+        "shinyLock": 0,
+        "additionalFlags": 0,
+        "ballSeal": 0,
+        "partySlot": 0
+      },
+      {
+        "ivs": 200,
+        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
+        "level": 50,
+        "species": "SPECIES_KINGDRA",
+        "item": "ITEM_DAMP_ROCK",
+        "moves": [
+          "MOVE_HYDRO_PUMP",
+          "MOVE_FLIP_TURN",
+          "MOVE_DRAGON_PULSE",
+          "MOVE_RAIN_DANCE"
+        ],
+        "ability": "ABILITY_SWIFT_SWIM",
+        "setIvs": [
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "setEvs": [
+          84,
+          84,
+          84,
+          84,
+          84,
+          84
+        ],
+        "nature": "NATURE_MODEST",
+        "shinyLock": 0,
+        "additionalFlags": 0,
+        "ballSeal": 0,
+        "partySlot": 1
+      },
+      {
+        "ivs": 200,
+        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 48,
         "species": "SPECIES_SCEPTILE",
         "item": "ITEM_GRASS_GEM",
@@ -3962,7 +4102,7 @@
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "partySlot": 0
+        "partySlot": 2
       },
       {
         "ivs": 200,
@@ -3994,76 +4134,6 @@
           84
         ],
         "nature": "NATURE_MODEST",
-        "shinyLock": 0,
-        "additionalFlags": 0,
-        "ballSeal": 0,
-        "partySlot": 1
-      },
-      {
-        "ivs": 200,
-        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
-        "level": 49,
-        "species": "SPECIES_GYARADOS",
-        "item": "ITEM_LEFTOVERS",
-        "moves": [
-          "MOVE_WAVE_CRASH",
-          "MOVE_DRAGON_RUSH",
-          "MOVE_THUNDER_WAVE",
-          "MOVE_PROTECT"
-        ],
-        "ability": "ABILITY_INTIMIDATE",
-        "setIvs": [
-          31,
-          31,
-          31,
-          31,
-          31,
-          31
-        ],
-        "setEvs": [
-          84,
-          84,
-          84,
-          84,
-          84,
-          84
-        ],
-        "nature": "NATURE_JOLLY",
-        "shinyLock": 0,
-        "additionalFlags": 0,
-        "ballSeal": 0,
-        "partySlot": 2
-      },
-      {
-        "ivs": 200,
-        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
-        "level": 48,
-        "species": "SPECIES_ALTARIA",
-        "item": "ITEM_CHARIZARDITE_X",
-        "moves": [
-          "MOVE_PLAY_ROUGH",
-          "MOVE_DEFOG",
-          "MOVE_HIGH_HORSEPOWER",
-          "MOVE_ROOST"
-        ],
-        "ability": "ABILITY_NATURAL_CURE",
-        "setIvs": [
-          31,
-          31,
-          31,
-          31,
-          31,
-          31
-        ],
-        "setEvs": [
-          84,
-          84,
-          84,
-          84,
-          84,
-          84
-        ],
-        "nature": "NATURE_JOLLY",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
@@ -4107,16 +4177,16 @@
       {
         "ivs": 200,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
-        "level": 50,
-        "species": "SPECIES_KINGDRA",
-        "item": "ITEM_DAMP_ROCK",
+        "level": 48,
+        "species": "SPECIES_ALTARIA",
+        "item": "ITEM_CHARIZARDITE_X",
         "moves": [
-          "MOVE_HYDRO_PUMP",
-          "MOVE_FLIP_TURN",
-          "MOVE_DRAGON_PULSE",
-          "MOVE_RAIN_DANCE"
+          "MOVE_PLAY_ROUGH",
+          "MOVE_TAILWIND",
+          "MOVE_HIGH_HORSEPOWER",
+          "MOVE_ROOST"
         ],
-        "ability": "ABILITY_SWIFT_SWIM",
+        "ability": "ABILITY_NATURAL_CURE",
         "setIvs": [
           31,
           31,
@@ -4133,7 +4203,7 @@
           84,
           84
         ],
-        "nature": "NATURE_MODEST",
+        "nature": "NATURE_JOLLY",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
@@ -20994,7 +21064,7 @@
         "moves": [
           "MOVE_WIDE_GUARD",
           "MOVE_FIRE_SPIN",
-          "MOVE_LAVA_PLUME",
+          "MOVE_PROTECT",
           "MOVE_HELPING_HAND"
         ],
         "ability": "ABILITY_DROUGHT",
@@ -21025,10 +21095,10 @@
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 58,
         "species": "SPECIES_DRUDDIGON",
-        "item": "ITEM_ROCKY_HELMET",
+        "item": "ITEM_ASSAULT_VEST",
         "moves": [
           "MOVE_FIRE_PUNCH",
-          "MOVE_OUTRAGE",
+          "MOVE_DRAGON_CLAW",
           "MOVE_CLOSE_COMBAT",
           "MOVE_THUNDER_PUNCH"
         ],
@@ -21101,7 +21171,7 @@
           "MOVE_WAVE_CRASH",
           "MOVE_ICE_FANG",
           "MOVE_DRAGON_RUSH",
-          "MOVE_DRAGON_DANCE"
+          "MOVE_PROTECT"
         ],
         "ability": "ABILITY_INTIMIDATE",
         "setIvs": [
@@ -21136,7 +21206,7 @@
           "MOVE_DRAGON_PULSE",
           "MOVE_ICE_BEAM",
           "MOVE_THUNDERBOLT",
-          "MOVE_HYDRO_PUMP"
+          "MOVE_TAILWIND"
         ],
         "ability": "ABILITY_THICK_FAT",
         "setIvs": [
@@ -21233,6 +21303,41 @@
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 56,
+        "species": "SPECIES_MALAMAR",
+        "item": "ITEM_CHARIZARDITE_X",
+        "moves": [
+          "MOVE_SUPERPOWER",
+          "MOVE_KNOCK_OFF",
+          "MOVE_PSYCHO_CUT",
+          "MOVE_ICE_HAMMER"
+        ],
+        "ability": "ABILITY_SUCTION_CUPS",
+        "setIvs": [
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "setEvs": [
+          84,
+          84,
+          84,
+          84,
+          84,
+          84
+        ],
+        "nature": "NATURE_IMPISH",
+        "shinyLock": 0,
+        "additionalFlags": 0,
+        "ballSeal": 0,
+        "partySlot": 1
+      },
+      {
+        "ivs": 255,
+        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
+        "level": 56,
         "species": "SPECIES_RAPIDASH_GALARIAN",
         "item": "ITEM_LUM_BERRY",
         "moves": [
@@ -21263,41 +21368,6 @@
         "additionalFlags": 0,
         "ballSeal": 0,
         "speciesExpression": "MON_WITH_FORM(SPECIES_RAPIDASH, 1)",
-        "partySlot": 1
-      },
-      {
-        "ivs": 255,
-        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
-        "level": 56,
-        "species": "SPECIES_MALAMAR",
-        "item": "ITEM_CHARIZARDITE_X",
-        "moves": [
-          "MOVE_SUPERPOWER",
-          "MOVE_KNOCK_OFF",
-          "MOVE_PSYCHO_CUT",
-          "MOVE_HYPNOSIS"
-        ],
-        "ability": "ABILITY_SUCTION_CUPS",
-        "setIvs": [
-          31,
-          31,
-          31,
-          31,
-          31,
-          31
-        ],
-        "setEvs": [
-          84,
-          84,
-          84,
-          84,
-          84,
-          84
-        ],
-        "nature": "NATURE_IMPISH",
-        "shinyLock": 0,
-        "additionalFlags": 0,
-        "ballSeal": 0,
         "partySlot": 2
       },
       {
@@ -21310,7 +21380,7 @@
           "MOVE_NIGHT_SLASH",
           "MOVE_PSYCHO_CUT",
           "MOVE_WAVE_CRASH",
-          "MOVE_FLIP_TURN"
+          "MOVE_AQUA_JET"
         ],
         "ability": "ABILITY_SHARPNESS",
         "setIvs": [
@@ -21343,7 +21413,7 @@
         "item": "ITEM_LEFTOVERS",
         "moves": [
           "MOVE_PSYCHIC",
-          "MOVE_CALM_MIND",
+          "MOVE_TAILWIND",
           "MOVE_ROOST",
           "MOVE_FOCUS_BLAST"
         ],
@@ -21446,8 +21516,8 @@
         "moves": [
           "MOVE_HELPING_HAND",
           "MOVE_MOONLIGHT",
-          "MOVE_DARK_PULSE",
-          "MOVE_BATON_PASS"
+          "MOVE_FOUL_PLAY",
+          "MOVE_SNARL"
         ],
         "ability": "ABILITY_OVERCOAT",
         "setIvs": [
@@ -21471,41 +21541,6 @@
         "additionalFlags": 0,
         "ballSeal": 0,
         "partySlot": 0
-      },
-      {
-        "ivs": 255,
-        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
-        "level": 56,
-        "species": "SPECIES_INCINEROAR",
-        "item": "ITEM_SITRUS_BERRY",
-        "moves": [
-          "MOVE_FAKE_OUT",
-          "MOVE_FLARE_BLITZ",
-          "MOVE_U_TURN",
-          "MOVE_KNOCK_OFF"
-        ],
-        "ability": "ABILITY_INTIMIDATE",
-        "setIvs": [
-          31,
-          31,
-          31,
-          31,
-          31,
-          31
-        ],
-        "setEvs": [
-          84,
-          84,
-          84,
-          84,
-          84,
-          84
-        ],
-        "nature": "NATURE_CAREFUL",
-        "shinyLock": 0,
-        "additionalFlags": 0,
-        "ballSeal": 0,
-        "partySlot": 1
       },
       {
         "ivs": 255,
@@ -21536,11 +21571,11 @@
           84,
           84
         ],
-        "nature": "NATURE_CAREFUL",
+        "nature": "NATURE_JOLLY",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "partySlot": 2
+        "partySlot": 1
       },
       {
         "ivs": 255,
@@ -21575,6 +21610,41 @@
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
+        "partySlot": 2
+      },
+      {
+        "ivs": 255,
+        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
+        "level": 56,
+        "species": "SPECIES_INCINEROAR",
+        "item": "ITEM_SITRUS_BERRY",
+        "moves": [
+          "MOVE_FAKE_OUT",
+          "MOVE_FLARE_BLITZ",
+          "MOVE_U_TURN",
+          "MOVE_KNOCK_OFF"
+        ],
+        "ability": "ABILITY_INTIMIDATE",
+        "setIvs": [
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "setEvs": [
+          84,
+          84,
+          84,
+          84,
+          84,
+          84
+        ],
+        "nature": "NATURE_CAREFUL",
+        "shinyLock": 0,
+        "additionalFlags": 0,
+        "ballSeal": 0,
         "partySlot": 3
       },
       {
@@ -21586,7 +21656,7 @@
         "moves": [
           "MOVE_SUCKER_PUNCH",
           "MOVE_IRON_HEAD",
-          "MOVE_GUILLOTINE",
+          "MOVE_LOW_KICK",
           "MOVE_KOWTOW_CLEAVE"
         ],
         "ability": "ABILITY_SUPREME_OVERLORD",
@@ -21687,11 +21757,11 @@
         "item": "ITEM_FOCUS_SASH",
         "moves": [
           "MOVE_TOXIC_SPIKES",
-          "MOVE_STEALTH_ROCK",
+          "MOVE_PROTECT",
           "MOVE_SLUDGE_WAVE",
           "MOVE_POWER_GEM"
         ],
-        "ability": "ABILITY_CORROSION",
+        "ability": "ABILITY_TOXIC_DEBRIS",
         "setIvs": [
           31,
           31,
@@ -21757,7 +21827,7 @@
         "item": "ITEM_CHARIZARDITE_X",
         "moves": [
           "MOVE_GUNK_SHOT",
-          "MOVE_BATON_PASS",
+          "MOVE_ROCK_CLIMB",
           "MOVE_MEGAHORN",
           "MOVE_HIGH_HORSEPOWER"
         ],
@@ -21791,7 +21861,7 @@
         "species": "SPECIES_ZANGOOSE",
         "item": "ITEM_TOXIC_ORB",
         "moves": [
-          "MOVE_GUNK_SHOT",
+          "MOVE_FACADE",
           "MOVE_CLOSE_COMBAT",
           "MOVE_EXTREME_SPEED",
           "MOVE_PROTECT"
@@ -21831,7 +21901,7 @@
           "MOVE_CRUNCH",
           "MOVE_SWORDS_DANCE"
         ],
-        "ability": "ABILITY_POISON_POINT",
+        "ability": "ABILITY_INTIMIDATE",
         "setIvs": [
           31,
           31,
@@ -21861,7 +21931,7 @@
         "species": "SPECIES_CROBAT",
         "item": "ITEM_BLACK_SLUDGE",
         "moves": [
-          "MOVE_SWORDS_DANCE",
+          "MOVE_TAILWIND",
           "MOVE_LEECH_LIFE",
           "MOVE_BRAVE_BIRD",
           "MOVE_POISON_JAB"
@@ -39250,10 +39320,10 @@
         "species": "SPECIES_HITMONCHAN",
         "item": "ITEM_FOCUS_SASH",
         "moves": [
-          "MOVE_MACH_PUNCH",
+          "MOVE_FAKE_OUT",
+          "MOVE_DRAIN_PUNCH",
           "MOVE_ICE_PUNCH",
-          "MOVE_THUNDER_PUNCH",
-          "MOVE_FIRE_PUNCH"
+          "MOVE_WIDE_GUARD"
         ],
         "ability": "ABILITY_IRON_FIST",
         "setIvs": [
@@ -39286,8 +39356,8 @@
         "item": "ITEM_FLAME_ORB",
         "moves": [
           "MOVE_BULLET_PUNCH",
-          "MOVE_KNOCK_OFF",
-          "MOVE_STRENGTH",
+          "MOVE_DETECT",
+          "MOVE_CLOSE_COMBAT",
           "MOVE_ROCK_SLIDE"
         ],
         "ability": "ABILITY_GUTS",
@@ -39320,7 +39390,7 @@
         "species": "SPECIES_FLAMIGO",
         "item": "ITEM_SITRUS_BERRY",
         "moves": [
-          "MOVE_BRUTAL_SWING",
+          "MOVE_CLOSE_COMBAT",
           "MOVE_BRAVE_BIRD",
           "MOVE_DETECT",
           "MOVE_ROOST"
@@ -39428,7 +39498,7 @@
           "MOVE_CLOSE_COMBAT",
           "MOVE_WAVE_CRASH",
           "MOVE_AQUA_JET",
-          "MOVE_SWORDS_DANCE"
+          "MOVE_PROTECT"
         ],
         "ability": "ABILITY_INTIMIDATE",
         "setIvs": [
@@ -64659,41 +64729,6 @@
         "ivs": 255,
         "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
         "level": 80,
-        "species": "SPECIES_STEELIX",
-        "item": "ITEM_LIFE_ORB",
-        "moves": [
-          "MOVE_HEADLONG_RUSH",
-          "MOVE_ROCK_SLIDE",
-          "MOVE_IRON_TAIL",
-          "MOVE_PROTECT"
-        ],
-        "ability": "ABILITY_ROCK_HEAD",
-        "setIvs": [
-          31,
-          31,
-          31,
-          31,
-          31,
-          31
-        ],
-        "setEvs": [
-          84,
-          84,
-          84,
-          84,
-          84,
-          84
-        ],
-        "nature": "NATURE_ADAMANT",
-        "shinyLock": 0,
-        "additionalFlags": 0,
-        "ballSeal": 0,
-        "partySlot": 3
-      },
-      {
-        "ivs": 255,
-        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
-        "level": 80,
         "species": "SPECIES_METAGROSS",
         "item": "ITEM_SITRUS_BERRY",
         "moves": [
@@ -64723,7 +64758,7 @@
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
-        "partySlot": 4
+        "partySlot": 3
       },
       {
         "ivs": 255,
@@ -64755,6 +64790,41 @@
           84
         ],
         "nature": "NATURE_IMPISH",
+        "shinyLock": 0,
+        "additionalFlags": 0,
+        "ballSeal": 0,
+        "partySlot": 4
+      },
+      {
+        "ivs": 255,
+        "abilitySlot": "TRAINER_POKEMON_ABILITY_1",
+        "level": 80,
+        "species": "SPECIES_STEELIX",
+        "item": "ITEM_LIFE_ORB",
+        "moves": [
+          "MOVE_HEADLONG_RUSH",
+          "MOVE_ROCK_SLIDE",
+          "MOVE_IRON_TAIL",
+          "MOVE_PROTECT"
+        ],
+        "ability": "ABILITY_ROCK_HEAD",
+        "setIvs": [
+          31,
+          31,
+          31,
+          31,
+          31,
+          31
+        ],
+        "setEvs": [
+          84,
+          84,
+          84,
+          84,
+          84,
+          84
+        ],
+        "nature": "NATURE_ADAMANT",
         "shinyLock": 0,
         "additionalFlags": 0,
         "ballSeal": 0,
